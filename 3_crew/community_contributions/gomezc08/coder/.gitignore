@@ -4,3 +4,4 @@ __pycache__/
 uv.lock
 output/
 README.md
+uv.lock
